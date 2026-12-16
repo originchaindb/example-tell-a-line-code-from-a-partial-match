@@ -1,0 +1,17 @@
+[
+  {
+    "id": "A",
+    "body": "line 1",
+    "route": "1"
+  },
+  {
+    "id": "B",
+    "body": "line 10",
+    "route": "10"
+  },
+  {
+    "id": "C",
+    "body": "platform 1",
+    "route": "3"
+  }
+]
