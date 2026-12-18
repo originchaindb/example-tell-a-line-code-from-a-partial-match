@@ -1,6 +1,6 @@
 # Tell a line code from a partial match
 
-**Public transit information** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3309) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#tell-a-line-code-from-a-partial-match)
+**Public transit information** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3309)
 
 **Did I just find the wrong train line?** A rider searches for line one. The digit also appears in line ten and on a platform sign. Three matches make a confusing answer.
 
